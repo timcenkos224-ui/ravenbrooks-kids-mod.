@@ -4,23 +4,23 @@ license="MIT"
 
 [[mods]]
 modId="secretneighboraddon"
-version="${file.jarVersion}"
-displayName="Secret Neighbor Addon"
-authors="Addon Dev"
+version="1.0.0"
+displayName="Secret Neighbor Kids Addon"
+authors="timcenkos224"
 description='''
-Аддон с предметами и способностями детей из Secret Neighbor и интеграцией с Ravenbrooks Cr - Hello Neighbor.
+Adds Secret Neighbor kids items and abilities integrated with Ravenbrooks Cr - Hello Neighbor.
 '''
 
 [[dependencies.secretneighboraddon]]
-modId="forge"
-mandatory=true
-versionRange="[47.2.0,)"
-ordering="NONE"
-side="BOTH"
+    modId="forge"
+    mandatory=true
+    versionRange="[47,)"
+    ordering="NONE"
+    side="BOTH"
 
 [[dependencies.secretneighboraddon]]
-modId="minecraft"
-mandatory=true
-versionRange="[1.20.1,1.21)"
-ordering="NONE"
-side="BOTH"
+    modId="minecraft"
+    mandatory=true
+    versionRange="[1.20.1,1.21)"
+    ordering="NONE"
+    side="BOTH"
