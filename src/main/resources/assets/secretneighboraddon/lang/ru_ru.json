@@ -1,0 +1,19 @@
+{
+  "itemGroup.secretneighboraddon.main": "Secret Neighbor Addon",
+  "item.secretneighboraddon.braves_bat": "Бита Храброй",
+  "item.secretneighboraddon.scouts_slingshot": "Рогатка Скаута",
+  "item.secretneighboraddon.slingshot_nut": "Гайка для рогатки",
+  "item.secretneighboraddon.leaders_whistle": "Ускорение Лидера",
+  "item.secretneighboraddon.enzos_camera": "Фотоаппарат Энцо",
+  "item.secretneighboraddon.gear": "Шестерёнка",
+  "item.secretneighboraddon.ivans_tablet": "Планшет изобретателя Ивана",
+  "item.secretneighboraddon.delroys_backpack": "Рюкзак Делроя",
+  "entity.secretneighboraddon.slingshot_nut": "Гайка для рогатки",
+  "entity.secretneighboraddon.trap_barrier": "Ловушка Ивана",
+  "message.secretneighboraddon.camera_found": "Найден ключ: %s",
+  "message.secretneighboraddon.camera_not_found": "Ключи Ravenbrooks поблизости не найдены",
+  "message.secretneighboraddon.ivan_mode": "Режим планшета: %s",
+  "message.secretneighboraddon.ivan_crafted": "Создано: %s",
+  "message.secretneighboraddon.ivan_trap_placed": "Ловушка Ивана установлена (-3 шестерёнки)",
+  "message.secretneighboraddon.ivan_need_gears": "Нужно шестерёнок: %s"
+}

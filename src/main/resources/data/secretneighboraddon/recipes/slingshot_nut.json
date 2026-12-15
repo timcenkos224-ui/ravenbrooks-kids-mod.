@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    { "item": "minecraft:iron_nugget" },
+    { "item": "minecraft:cobblestone" }
+  ],
+  "result": {
+    "item": "secretneighboraddon:slingshot_nut",
+    "count": 8
+  }
+}

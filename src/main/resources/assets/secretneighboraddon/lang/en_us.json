@@ -1,0 +1,19 @@
+{
+  "itemGroup.secretneighboraddon.main": "Secret Neighbor Addon",
+  "item.secretneighboraddon.braves_bat": "Brave's Bat",
+  "item.secretneighboraddon.scouts_slingshot": "Scout's Slingshot",
+  "item.secretneighboraddon.slingshot_nut": "Slingshot Nut",
+  "item.secretneighboraddon.leaders_whistle": "Leader's Whistle",
+  "item.secretneighboraddon.enzos_camera": "Enzo's Camera",
+  "item.secretneighboraddon.gear": "Gear",
+  "item.secretneighboraddon.ivans_tablet": "Ivan's Inventor Tablet",
+  "item.secretneighboraddon.delroys_backpack": "Delroy's Backpack",
+  "entity.secretneighboraddon.slingshot_nut": "Slingshot Nut",
+  "entity.secretneighboraddon.trap_barrier": "Ivan's Trap",
+  "message.secretneighboraddon.camera_found": "Key spotted: %s",
+  "message.secretneighboraddon.camera_not_found": "No Ravenbrooks keys found nearby",
+  "message.secretneighboraddon.ivan_mode": "Tablet mode: %s",
+  "message.secretneighboraddon.ivan_crafted": "Crafted: %s",
+  "message.secretneighboraddon.ivan_trap_placed": "Ivan's trap placed (-3 gears)",
+  "message.secretneighboraddon.ivan_need_gears": "Gears required: %s"
+}
