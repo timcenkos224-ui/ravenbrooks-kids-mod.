@@ -66,7 +66,7 @@ public class EnzosCameraItem extends Item {
             level.playSound(
                     null,
                     player.blockPosition(),
-                    SoundEvents.CAMERA_TAKE_PICTURE,
+                    SoundEvents.SPYGLASS_USE,
                     SoundSource.PLAYERS,
                     1.5f,
                     1.1f
